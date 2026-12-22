@@ -3240,4 +3240,12 @@
     <string name="install_bypass_warning_title">Use at your own risk</string>
     <string name="install_bypass_warning_message">These options weaken Android\'s app installation security. Wrong use can cause app crashes, data loss, security issues or a device that won\'t boot.\n\nThe developer is not responsible for anything that happens to your device or data. Back up your data before you continue.</string>
     <string name="install_bypass_warning_countdown">%1$s (%2$d)</string>
+
+    <!-- File Dock -->
+    <string name="file_dock_title">File Dock</string>
+    <string name="file_dock_enabled_title">File Dock</string>
+    <string name="file_dock_enabled_summary">Keep a tray on the screen edge for text, images and files. Drag things onto it, then drag them into any app later</string>
+    <string name="file_dock_side_title">Dock position</string>
+    <string name="file_dock_side_right">Right edge</string>
+    <string name="file_dock_side_left">Left edge</string>
 </resources>
